@@ -32,3 +32,6 @@ This is the deep-page. From the main dashboard, you can drill through to this vi
 ## Conclusion
 
 This dashboard showcases how Power BI can transform raw job posting data into a powerful tool for career analysis.It allows users to slice , filter, and drill through data to make informed decisions about their career paths.
+
+## Credits
+- This project was completed as part of Luke Barousse's Power BI course to learn and practice data analysis workflows.
